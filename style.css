@@ -1,0 +1,83 @@
+*{margin: 0 auto;
+padding: 0 auto;
+text-align:center;
+}
+
+header{
+width:1200px;
+height:110px;
+margin-top: 10px;
+border: black solid 2px;
+}
+
+main{border: blue solid 2px;
+width: 1200px;
+height: 400px;
+background-color: bisque;}
+
+
+
+section{border: red solid 2px;
+width:1200px;
+height: 400px;}
+
+footer{border: black solid 2px;
+width:1200px;
+height:	60px;}
+
+.logo{
+width:1200px;
+height:30px;
+
+}
+
+ul{list-style-type:none;
+padding-top: 50px;}
+
+li{
+    display: inline;
+    margin-right: 30px;
+}
+
+a:visited{color: red;}
+
+a:active{color: yellow;}
+
+a:link{color:green}
+
+.imagen{
+width: 300px;
+height: 150px;
+float: left;
+margin-right: 50px;
+margin-left: 50px;
+margin-bottom:10px;
+margin-top: 30px;
+}
+
+img{border: solid grey 2px;}
+
+.rosa{background-color: pink;
+color: blue;
+margin: 50px 150px 50px 150px;
+float: left;
+} 
+
+.rosa:hover{background-color: red;}
+
+.center{padding:10px;
+width: 270px;
+height: 145px ;
+padding-top: 130px;}
+
+.scroll{overflow: auto;
+padding:10px;
+width: 270px;
+height:270px ;}
+
+.cajarosa{border: 2px solid pink;
+width: 600px;
+height: 15px;
+margin-top: 10px;
+overflow: auto;
+padding: 10px;}
